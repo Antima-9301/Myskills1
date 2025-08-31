@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Examples</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff8f0;
+      margin: 0;
+      padding: 20px;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    h1, h2 { color: #333; }
+    .example {
+      background: white;
+      padding: 15px;
+      margin: 15px auto;
+      border-radius: 8px;
+      width: 80%;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    code {
+      display: block;
+      background: #eee;
+      padding: 10px;
+      margin-top: 8px;
+      border-radius: 5px;
+      font-family: Consolas, monospace;
+      white-space: pre-wrap;
+    }
+    button {
+      background: #4CAF50;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #4CAF50;
+    }
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      text-decoration: none;
+      padding: 10px 15px;
+      background: #4CAF50;
+      color: white;
+      border-radius: 5px;
+    }
+    a:hover {
+      background: #4CAF50;
+    }
+    .center {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>JavaScript Examples</h1>
+  </header>
+   <section>
+    <p>
+      <b>JavaScript</b> ek programming language hai jo mainly **webpages ko interactive banane** ke liye use hoti hai.<br>
+      Example: button click par message show karna, image slider, form validation, etc.
+    </p>
+  </section>
+
+
+  <h1 class="center">JavaScript Examples</h1>
+
+  <div class="example">
+    <h2>1. Alert Example</h2>
+    <p>JavaScript me alert message show karne ke liye <code>alert()</code> use hota hai.</p>
+  
+
+  <div class="example">
+    <h2>1. Alert Box</h2>
+    <p>JavaScript me <code>alert()</code> ek popup message dikhata hai.</p>
+    <code>
+&lt;script&gt;<br>
+alert("Hello, Welcome to JavaScript!");<br>
+&lt;/script&gt;
+    </code>
+    <button onclick="alert('Hello, Welcome to JavaScript!')">Try It</button>
+  </div>
+
+  <div class="example">
+    <h2>2. Change Text with Button</h2>
+    <p>Button click karne par text change ho jayega.</p>
+    <code>
+&lt;script&gt;<br>
+function changeText() {<br>
+&nbsp;&nbsp;document.getElementById("demo").innerHTML = "Text Changed!";<br>
+}<br>
+&lt;/script&gt;
+    </code>
+    <p id="demo">This is original text.</p>
+    <button onclick="changeText()">Click Me</button>
+  </div>
+
+  <div class="example">
+    <h2>3. Simple Calculation</h2>
+    <p>2 number ko add karne ka example.</p>
+    <code>
+&lt;script&gt;<br>
+function addNumbers() {<br>
+&nbsp;&nbsp;let a = 5;<br>
+&nbsp;&nbsp;let b = 10;<br>
+&nbsp;&nbsp;let sum = a + b;<br>
+&nbsp;&nbsp;alert("Sum is: " + sum);<br>
+}<br>
+&lt;/script&gt;
+    </code>
+    <button onclick="addNumbers()">Calculate 5 + 10</button>
+  </div>
+
+
+  <script>
+    function changeText() {
+      document.getElementById("demo").innerHTML = "Text Changed!";
+    }
+    function addNumbers() {
+      let a = 5;
+      let b = 10;
+      let sum = a + b;
+      alert("Sum is: " + sum);
+    }
+  </script>
+   <div class="center">
+    <a href="index.html">⬅ Back to Home</a>
+  </div>
+
+</body>
+</html>
